@@ -7,7 +7,7 @@
 
 ---
 
-[![RedlanceEmotes Banner](https://cdn.redlance.org/banners/redlanceemotes/v5.webp)](https://emotes.redlance.org/author/PrayoadMii)
+[![RedlanceEmotes Banner](https://widgets.redlance.org/stickers/authors/PrayoadMii.webp)](https://emotes.redlance.org/author/PrayoadMii)
 
 ## **To Lazy For Manual Installation?**
 
