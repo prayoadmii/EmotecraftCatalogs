@@ -36,3 +36,7 @@
 ---
 
 **You're Ready To Go!**
+
+---
+
+**All Emotes Here Was Made With [Blockbench](https://blockbench.net/)**
